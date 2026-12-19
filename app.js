@@ -54,16 +54,16 @@
 
   const MOOD_CONTENT = {
     dawn: {
-      title: "Morning mist and golden dawn",
-      copy: "Volumetric sunbeams cut behind karst cliffs and waterfalls while your swallow threads bamboo shrine gates over a bright mirror river.",
+      title: "First light over the valley",
+      copy: "Mist sits low over the water while bamboo gates and waterfalls pass beneath your wings.",
     },
     dusk: {
-      title: "Amber dusk and Spirit Fever",
-      copy: "Chain golden center rings, river skims, dragonflies, and spirit pearls to gild the valley in warm amber mist and surge your score.",
+      title: "Evening glow and Spirit Fever",
+      copy: "Chain center passes, dragonflies, and spirit pearls to fill the valley with warm golden light.",
     },
     night: {
-      title: "Moonlit valley and glowing paper lanterns",
-      copy: "Real-time 2D normal-mapped lantern light sweeps across upright temple brackets, braided silk tassels, and refractive water reflections.",
+      title: "Moonlight and paper lanterns",
+      copy: "Glowing lanterns hang from every gate and drift across the dark sky, reflected in the river below.",
     },
   };
 
@@ -102,7 +102,7 @@
     });
   });
 
-  // 5. Real original D-pentatonic soundtrack player
+  // 5. Valley music player
   const audioEl = document.getElementById("valley-audio");
   const playBtn = document.getElementById("audio-toggle");
   const scrubber = document.getElementById("audio-scrubber");
