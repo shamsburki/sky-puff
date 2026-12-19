@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shamsburki.github.io/sky-puff/sitemap.xml
